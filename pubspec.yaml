@@ -1,0 +1,122 @@
+name: traders_talk
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+2
+
+environment:
+  sdk: ^3.9.2
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  intl:
+
+  # Connectivity
+  connectivity_plus:
+  internet_connection_checker_plus: ^2.7.2
+  http:
+
+  #notifications:
+  flutter_local_notifications: ^19.3.0
+  
+  #permission:
+  permission_handler: ^12.0.0+1
+
+  # Device Info
+  device_info_plus:
+
+  #file
+  file_picker: ^10.3.2
+  path:
+  path_provider: ^2.1.5
+  flutter_file_downloader: ^2.1.0
+
+  #image Handling
+  image_picker: ^1.2.0
+  cached_network_image: ^3.4.1
+
+
+  #url
+  url_launcher: ^6.3.2
+
+  #storage:
+  uuid: ^4.5.1
+  flutter_secure_storage: ^9.2.4
+  shared_preferences:
+
+  #state management:
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.7
+  provider: ^6.1.5+1
+
+  #in-app-calling:
+  agora_rtc_engine: ^6.5.3
+  just_audio: ^0.10.5
+  flutter_audio_output: ^0.0.4
+  flutter_callkit_incoming: ^3.0.0
+
+  #firebase
+  firebase_messaging: ^16.0.2
+  firebase_core: ^4.1.1
+
+
+  #payment Gateway:
+  razorpay_flutter: ^1.4.0
+
+  #ui
+  pinput:
+  auto_size_text: ^3.0.0
+
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^5.0.0
+
+
+
+# The following section is specific to Flutter packages.
+flutter:
+
+
+  uses-material-design: true
+
+
+  fonts:
+    - family: poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+  assets:
+    - assets/app_icon.png
+    - assets/recharge.png
+    - assets/users.png
+    - assets/history.png
+    - assets/profile_pic.png
+    - assets/receive_call.png
+    - assets/start_call.png
+    - assets/trader_wallet.png
+    - assets/star_icon.png
+    - assets/coin.png
+    - assets/calling_pic.png
+    - assets/location.png
+    - assets/chat.png
+    - assets/male_gender.png
+    - assets/female_gender.png
+    - assets/clock.png
+    - assets/sample_avatar.png
+    - assets/rupee_1.png
+    - assets/rupee_2.png
+    - assets/audio/ringing.wav
+    - assets/new_coins.png
+    - assets/coin_bag.png
+
+

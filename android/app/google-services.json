@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "767961753231",
+    "project_id": "traderstalk-779ff",
+    "storage_bucket": "traderstalk-779ff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767961753231:android:6f6c1a8ac17f31d94b72fa",
+        "android_client_info": {
+          "package_name": "com.dreamz.trackmedss"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADZgGKhVTwCR3-MuWAJIacRld37QFCkv4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767961753231:android:30ac38db12de39df4b72fa",
+        "android_client_info": {
+          "package_name": "com.dreamz.traders.talkk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADZgGKhVTwCR3-MuWAJIacRld37QFCkv4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767961753231:android:4e38b5f9bae132454b72fa",
+        "android_client_info": {
+          "package_name": "com.dreamz.traders_talk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADZgGKhVTwCR3-MuWAJIacRld37QFCkv4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
